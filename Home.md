@@ -30,6 +30,9 @@ Metrics er faktorer som hastighed, afstand, antal hop eller båndbredde.
 
 ### **3.  På baggrund af en subnet/wildcard maske at beregne et IP-range.**
 
+VLSM:?
+For at kunne subnet
+
 
 
 ### **4.  At forklare hvordan en switch fungerer og anvendes i et firmanetværk.**
