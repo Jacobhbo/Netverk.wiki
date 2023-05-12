@@ -16,7 +16,15 @@ Fordele: Dele internetforbindelsen på tværs af flere enheder. Øget sikkerhed
 
 ### **2.  At beregne hvilken vej trafikken vil tage igennem netværket, baseret på output fra routertabeller i IPv4 og/eller IPv6**
 
-For at vide vejen gennem netværket skal du have styr på hvad dens destination IP-addresse er.
+For at vide vejen gennem netværket skal du have styr på hvad IP-addressen for afsenderen og destinationen er.
+
+En routertabel er en liste over de forskellige netværksruter, som routeren kender til, og som kan bruges til at sende data videre gennem netværket.
+
+Routertabellen indeholder information om, hvilke ruter der er tilgængelige og hvilke metrics som er for den bedste rute.
+
+Metrics er faktorer som hastighed, afstand, antal hop eller båndbredde.
+
+![image](https://github.com/Jacobhbo/Netverk/assets/111510486/fae5e0e5-bab4-4669-af5f-b3d2a6517ec5)
 
 
 
