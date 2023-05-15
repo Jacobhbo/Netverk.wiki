@@ -24,14 +24,22 @@ Routertabellen indeholder information om, hvilke ruter der er tilgængelige og h
 
 Metrics er faktorer som hastighed, afstand, antal hop eller båndbredde.
 
-![image](https://github.com/Jacobhbo/Netverk/assets/111510486/fae5e0e5-bab4-4669-af5f-b3d2a6517ec5)
+![image](https://github.com/Jacobhbo/Netverk/assets/111510486/cad9c08b-859d-4444-837c-01e16eb99379)
 
 
 
 ### **3.  På baggrund af en subnet/wildcard maske at beregne et IP-range.**
 
-VLSM:?
-For at kunne subnet
+Man skal forstå subnet for at kunne beregne et IP-Range
+
+Konverter subnet/wildcard masken til binær
+
+Find netværksadressen
+
+Find broadcastadressen
+
+Find hostområdet
+
 
 
 
@@ -41,10 +49,12 @@ For at kunne subnet
 
 ### **5.  At konfigurere basale sikkerhedsfunktioner på en router/switch f.eks. SSH og passwords.**
 
+Find kommandoer!
 
 
 ### **6.  At konfigurere en switch med VLANs, port-security og trunking**
 
+Find kommandoer
 
 
 ### **7.  At implementere Inter-VLAN routing vha. en router eller en L3 Switch.**
@@ -69,6 +79,11 @@ For at kunne subnet
 
 ### **12. At konfigurere DHCP server på en router.**
 
+Config t
+
+ip dhcp excluded-address first_ip last_ip
+ip dhcp pool first_network
+default-router 
 
 
 ### **13. At konfigurere og anvende standard Access-lister (ACL) i forbindelse med Network Address Translation (NAT) og simpel IP trafikregulering.**
