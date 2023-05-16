@@ -45,11 +45,25 @@ Find hostområdet
 
 ### **4.  At forklare hvordan en switch fungerer og anvendes i et firmanetværk.**
 
+En swtich hos et firmanetværk bruges til at oprette forbindelse til alle netværksenhederne såsom computere, printere og servere
 
 
 ### **5.  At konfigurere basale sikkerhedsfunktioner på en router/switch f.eks. SSH og passwords.**
 
-Find kommandoer!
+config t (indtaste konfigurationstilstand.)
+
+crypto key generate rsa (kryptering og dekryptering af data)
+
+giv 1024 bits (længden af nøglen, indflydelse på sikkerheden)
+
+line vty 0 15 (alle VTY-linjerne, samme konfigurationsindstillinger.)
+
+transport input ssh (Kun at acceptere SSH-forbindelser.)
+
+username [brugernavn] privilege 15 secret [adgangskode] (brugerkonto med administratorrettigheder og en adgangskode.)
+
+write memory (gemmes konfigurationen på enhedens startup-konfigurationsfil.)
+
 
 
 ### **6.  At konfigurere en switch med VLANs, port-security og trunking**
