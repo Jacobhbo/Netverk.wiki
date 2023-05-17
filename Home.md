@@ -3,7 +3,7 @@
 
 ### **1.  At selvstændig eller i samarbejde med andre løse en arbejdsopgave omhandlende en routet netværksløsning.**
 
-Netværksinfrastruktur hvor man bruger er en router til at forbinde forskellige netværk sammen og muliggøre kommunikation mellem dem.
+Netværksinfrastruktur er hvor man bruger en router til at forbinde forskellige netværk sammen og muliggøre kommunikation mellem dem.
 
 Kan gøres både med kabler og trådløse netværksforbindelser.
 
@@ -32,13 +32,9 @@ Metrics er faktorer som hastighed, afstand, antal hop eller båndbredde.
 
 Man skal forstå subnet for at kunne beregne et IP-Range
 
-Konverter subnet/wildcard masken til binær
+Konverter subnet/wildcard masken til binær form (fks /24 = 11111111.11111111.11111111.00000000)
 
-Find netværksadressen
-
-Find broadcastadressen
-
-Find hostområdet
+Find host. Fks 192.168.0.0 - 192.168.0.255. Netværksaddressen får 192.168.0.0 og Broadcast 192.168.0.255 så range er 192.168.0.1 - 192.168.0.254
 
 
 
@@ -102,9 +98,21 @@ default-router
 
 ### **13. At konfigurere og anvende standard Access-lister (ACL) i forbindelse med Network Address Translation (NAT) og simpel IP trafikregulering.**
 
+Med ACL kan du 
+
 
 
 ### **14. At implementere NAT på en router.**
+
+Tildel både en IP-addresse til det eksterne og interne netværk. (eksterne = fysisk,   interne = digitalt)
+
+Vælg hvilken type NAT du ville udføre (Static NAT, Dynamic NAT, NAT overload/PAT)
+
+Opsæt NAT-regler hvor du angiver hvilke IP-addresser der skal oversættes fra interne til eksterne netværk
+
+Opret en netværksrute som fx statisk rute eller en dynamisk ruteprotokol (sikrer at routeren kender ruten til både intern og ekstern netværk)
+
+Du kan tilføje firewall-regler for kontrol over trafikken
 
 
 
