@@ -69,7 +69,7 @@ Find kommandoer
 
 ### **7.  At implementere Inter-VLAN routing vha. en router eller en L3 Switch.**
 
-
+Opsæt VLAN
 
 ### **8.  At Implementere statisk routing mellem to routere på IPv4 og/eller IPv6.**
 
@@ -98,7 +98,11 @@ default-router
 
 ### **13. At konfigurere og anvende standard Access-lister (ACL) i forbindelse med Network Address Translation (NAT) og simpel IP trafikregulering.**
 
-Med ACL kan du 
+Det er to forskellige hovedtyper ACL'er:
+Standard ACL: Tillade eller blokere trafik baseret på kilde-IP-addressen. En simpel trafikregulering
+
+Udvidede ACL: Kontrollere og filtrere trafik basseret på flere kriterier, såsom kilde- og destinations-IP-addresser, protokoller, portnumre og andre attributter. Avanceret trafikregulering og sikkerhedskontrol 
+
 
 
 
