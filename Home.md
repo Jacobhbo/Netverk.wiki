@@ -43,6 +43,17 @@ Find host. Fks 192.168.0.0 - 192.168.0.255. Netværksaddressen får 192.168.0.0 
 
 En swtich hos et firmanetværk bruges til at oprette forbindelse til alle netværksenhederne såsom computere, printere og servere
 
+MAC-adressering (Media Access Control) til at identificere enhederne i netværket. Hver enhed, der er tilsluttet switchen, har en unik MAC-adresse. 
+Sendes til den specifikke enhed
+
+Opdele netværket i separate virtuelle netværk, hvor enheder kun kan kommunikere inden for deres tildelte VLAN. Øget sikkerhed og kontrol over netværkstrafikken.
+
+Portmirroring tillader switchen at kopiere og sende en kopi af alle datapakker, der passerer gennem en bestemt port, til en anden port. Godt til overvågning af netværkstrafik eller til fejlfinding.
+
+Quality of Service (QoS): Switchen kan prioritere visse typer af netværkstrafik over andre. For eksempel kan den give højere prioritet til stemme- eller videoopkald for at sikre en god kvalitet af disse tjenester.
+
+Redundans og linkaggregering: Flere porte kombineres for at øge båndbredden og sikre, at der er backup-forbindelser, hvis en port eller forbindelse fejler.
+
 
 ### **5.  At konfigurere basale sikkerhedsfunktioner på en router/switch f.eks. SSH og passwords.**
 
