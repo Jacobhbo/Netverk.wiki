@@ -75,8 +75,11 @@ write memory (gemmes konfigurationen på enhedens startup-konfigurationsfil.)
 
 ### **6.  At konfigurere en switch med VLANs, port-security og trunking**
 
-Find kommandoer
+Log ind på Switchen, brug terminalprogram PuTTy.
 
+Opret VLANs:  Definer de ønskede VLANs på switchen ved at tildele dem et VLAN-nummer og et navn. For eksempel kan du bruge kommandoen "vlan <VLAN-nummer> name <VLAN-navn>"
+
+Brug kommandoen "interface <interface-navn>" efterfulgt af "switchport mode trunk" for at konfigurere interfacet som en trunk-port.
 
 ### **7.  At implementere Inter-VLAN routing vha. en router eller en L3 Switch.**
 
