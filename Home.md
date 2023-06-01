@@ -77,17 +77,51 @@ write memory (gemmes konfigurationen på enhedens startup-konfigurationsfil.)
 
 Log ind på Switchen, brug terminalprogram PuTTy.
 
+-------------------------------------------------------------
+
 Opret VLANs:  Definer de ønskede VLANs på switchen ved at tildele dem et VLAN-nummer og et navn. For eksempel kan du bruge kommandoen "vlan <VLAN-nummer> name <VLAN-navn>"
+
+-------------------------------------------------------------
 
 Brug kommandoen "interface <interface-navn>" efterfulgt af "switchport mode trunk" for at konfigurere interfacet som en trunk-port.
 
+
 ### **7.  At implementere Inter-VLAN routing vha. en router eller en L3 Switch.**
 
-Opsæt VLAN
+For at opnå inter-VLAN-routing med en router, skal du oprette separate fysiske interfaces til hver VLAN. Disse interfaces kan derefter konfigureres med individuelle IP-adresser, og routeren kan oprette routingtabeller for at muliggøre trafikruting mellem VLAN'erne. Routeren vil kræve ekstra konfiguration og kan være mere kompleks at administrere i forhold til en Layer 3-switch.
+
+Layer 3-switch har både switch-funktionalitet til at håndtere VLAN-trafik og routing-funktionalitet til at håndtere trafik mellem VLAN'erne. Layer 3-switches kan konfigureres med VLAN'er og IP-adresser på grænsefladerne, ligesom en router. Fordelen ved at bruge en Layer 3-switch til inter-VLAN-routing er, at den giver højere ydeevne og lavere latenstid end en separat router.
 
 ### **8.  At Implementere statisk routing mellem to routere på IPv4 og/eller IPv6.**
 
+Konfigurer IP-adresserne: 
+IPv4 kommando : "ip address"
+IPv6 kommando : "ipv6 address"
 
+-------------------------------------------------------------
+
+Aktivér routing-funktionaliteten på begge routere ved at aktivere IP-routing.
+Kommando : "ip routing"
+
+-------------------------------------------------------------
+
+Identificér de netværk, der skal routes mellem de to routere.
+
+-------------------------------------------------------------
+
+Konfigurer statisk routing på begge routere. 
+
+IPv4 bruges kommandoen "ip route" efterfulgt af destinationssubnettet og næste hop-adressen.
+
+IPv6 bruges kommandoen "ipv6 route" efterfulgt af destinationssubnettet og udgangsgrænsefladen eller næste hop-adressen.
+
+-------------------------------------------------------------
+
+Gentag trin 4 på den anden router, men omvendt. Dette sikrer, at begge routere har den nødvendige information til at sende trafikken til hinanden.
+
+-------------------------------------------------------------
+
+Test forbindelsen ved at sende ping- eller traceroute-kommandoer fra en enhed på et subnet til en enhed på det andet subnet.
 
 ### **9.  At forklare funktionen af og konfigurere en default route.**
 
