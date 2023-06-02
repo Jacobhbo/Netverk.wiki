@@ -117,7 +117,7 @@ IPv6 bruges kommandoen "ipv6 route" efterfulgt af destinationssubnettet og udgan
 
 -------------------------------------------------------------
 
-Gentag trin 4 på den anden router, men omvendt. Dette sikrer, at begge routere har den nødvendige information til at sende trafikken til hinanden.
+Gentag det ovenover på den anden router, men omvendt. Dette sikrer, at begge routere har den nødvendige information til at sende trafikken til hinanden.
 
 -------------------------------------------------------------
 
@@ -125,13 +125,38 @@ Test forbindelsen ved at sende ping- eller traceroute-kommandoer fra en enhed p�
 
 ### **9.  At forklare funktionen af og konfigurere en default route.**
 
+Til at starte med gå i routerens konfigurationstilstand med kommandoen "config t"
+
+Skriv ind default-route kommandoen, for IPv4 er kommandoen "ip route 0.0.0.0 0.0.0.0 <næste hop-adresse / IP-addressen på gateway>
+
+Gem ændringerne ved at skrive "end" og derefter "write" eller "copy running-config startup-config"
 
 
 ### **10. At konfigurere og idriftsætte en dynamisk routerprotokol (f.eks. RIP).**
 
+Først identificer de routere som er i RIP-netværket. Der skal være mindst to routere for at etablere dynamisk routing.
 
+Konfigurer IP-adresserne på hver router
+
+Aktiver routing-funktionaliteten på hver router med kommandoen "ip routing" i global konfigurationstilstand.
+
+Vælg en version RIP (RIP version 1 eller 2). RIP version 2 er mere moderne og understøtter blandet andet subnetmaskoplysninger og understøttelse af IPv6
+
+Konfigurer RIP på begge router ved at følge disse trin:
+
+Gå ind i routerens konfigurationstilstand ved at skrive "config t"
+
+Skriv kommandoen "router rip" for at aktivere RIP-konfigurationstilstanden.
+
+Skriv kommandoen "version 2" for at vælge RIP version 2
+
+Skriv kommandoen "network <netværksadresse>". Gentag denne kommando for hvert netværk.
+
+Gem ændringerne ved at skrive "end" og derefter "write" eller "copy running-config startup-config"
 
 ### **11. At forklare forskellen på dynamiske routerprotokoller (IGP/EGP – Distance Vector/Link State).**
+
+
 
 
 
@@ -150,8 +175,6 @@ Det er to forskellige hovedtyper ACL'er:
 Standard ACL: Tillade eller blokere trafik baseret på kilde-IP-addressen. En simpel trafikregulering
 
 Udvidede ACL: Kontrollere og filtrere trafik basseret på flere kriterier, såsom kilde- og destinations-IP-addresser, protokoller, portnumre og andre attributter. Avanceret trafikregulering og sikkerhedskontrol 
-
-
 
 
 ### **14. At implementere NAT på en router.**
