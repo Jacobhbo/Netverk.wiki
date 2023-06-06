@@ -55,6 +55,8 @@ Quality of Service (QoS): Switchen kan prioritere visse typer af netværkstrafik
 Redundans og linkaggregering: Flere porte kombineres for at øge båndbredden og sikre, at der er backup-forbindelser, hvis en port eller forbindelse fejler.
 
 
+
+
 ### **5.  At konfigurere basale sikkerhedsfunktioner på en router/switch f.eks. SSH og passwords.**
 
 config t (indtaste konfigurationstilstand.)
