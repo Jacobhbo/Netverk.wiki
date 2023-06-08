@@ -158,8 +158,11 @@ Gem ændringerne ved at skrive "end" og derefter "write" eller "copy running-con
 
 ### **11. At forklare forskellen på dynamiske routerprotokoller (IGP/EGP – Distance Vector/Link State).**
 
+Dynamiske routerprotokoller anvendes i netværk til at udveksle routinginformation mellem routere og opdatere routingtabeller automatisk.
 
+Der er to forskellige typer af dynamiske protokoller: Interior Gateway Protocols (IGP) og Exterior Gateway Protocols (EGP). 
 
+Interior Gateway Protocols (IGP):
 
 
 ### **12. At konfigurere DHCP server på en router.**
